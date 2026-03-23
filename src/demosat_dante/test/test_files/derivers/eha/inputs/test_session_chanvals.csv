@@ -1,0 +1,5 @@
+channelId,name,ert,scet,rct,lst,sclk,dn,dnStr,eu,status,type,recordType,sessionId,sessionHost,dssId,vcid,module,dnAlarmState,euAlarmState,realtime
+B-0035,GREATER_THAN_DN,2025-072T17:13:47.184000,2010-001T00:02:24.378767,,,144.37877,0,None,,None,FAIL,eha,1,test-host,0,0,fs,False,False,False
+B-0035,GREATER_THAN_DN,2025-072T17:13:48.184000,2010-001T00:02:24.378767,,,144.37877,0,None,,None,FAIL,eha,1,test-host,0,0,fs,False,False,False
+B-0035,GREATER_THAN_DN,2025-072T17:13:49.184000,2010-001T00:02:24.378767,,,144.37877,0,None,,None,FAIL,eha,1,test-host,0,0,fs,False,False,False
+B-0035,GREATER_THAN_DN,2025-072T17:13:50.184000,2010-001T00:02:24.378767,,,144.37877,0,None,,None,FAIL,eha,1,test-host,0,0,fs,False,False,False

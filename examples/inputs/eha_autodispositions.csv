@@ -1,0 +1,6 @@
+﻿Group,Channel ID,Display Name,Data Type,Expected Value,Condition,Tolerance,Headline (True),Disposition Message (True),Headline (False),Disposition Message (False),Special Handling,Actual Value,Measurement Time,Derivation Handling,Disposition Handling
+EPS_PWR,EPS-0001,BATTERY_VOLTAGE,eu,75.5,lt,,Ops Check,Battery voltage is nominal.,Voltage Alert,Battery voltage outside nominal range (28V-32V).,,,,
+EPS_PWR,EPS-0002,BUS_CURRENT,eu,1.5,gt,,Ops Check,Current draw is nominal.,Current Spike,High current draw detected; check heater/transmitter states.,,,,
+INST_HEALTH,INST-0003,CCD_TEMP,eu,20.0,gt,,Ops Check,Instrument temperature within limits.,Thermal Alert,Instrument temperature high; check cooling system.,,,,
+ADCS_NAV,ADCS-2001,TARGET_LAT_ERR,eu,12,eq,0,Nominal,Pointing error within tolerance.,Error,Spacecraft pointing error exceeds 1.0 degree.,,,,
+HEATER_STATUS,EPS-0010,HEATER_STATUS_WORD,dn,1000,eq,0,Nominal,Heater Status Nominal,Error,Heater Status Off-Nominal,,,,
